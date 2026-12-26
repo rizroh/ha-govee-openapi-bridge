@@ -23,7 +23,7 @@
    ```text
    https://github.com/rizroh/ha-govee-openapi-bridge
    ```
-4. 喺商店內找到 **Govee OpenAPI Bridge Add-on** 區塊，點擊 **Govee OpenAPI Bridge** → **安裝（Install）**（首次安裝會由 Supervisor 自動編譯 Rust 執行檔，需時數分鐘）。
+4. 喺商店內找到 **Govee OpenAPI Bridge Add-on** 區塊，點擊 **Govee OpenAPI Bridge** → **安裝（Install）**（會直接由 GitHub Container Registry 下載預先編譯好嘅 `aarch64`／`amd64` 映像，幾秒內即可安裝完成，無須本機編譯）。
 5. 安裝完成後，進入 **設定（Configuration）** 分頁，於 `govee_api_key` 填入你嘅 Govee Developer API Key 並儲存。
 6. 返回 **資訊（Info）** 分頁點擊 **啟動（Start）**（建議開啟「開機時啟動」與「看門狗」），並於 **日誌（Log）** 分頁確認裝置已成功發現及連線至 Mosquitto。
 

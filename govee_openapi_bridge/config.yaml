@@ -1,14 +1,12 @@
 name: "Govee OpenAPI Bridge"
 description: "Official Govee OpenAPI to Home Assistant MQTT Bridge with real-time event subscription"
-version: "1.0.0"
+version: "1.0.1"
 slug: "govee_openapi_bridge"
+image: "ghcr.io/rizroh/govee-openapi-bridge"
 init: false
 arch:
   - aarch64
   - amd64
-  - armv7
-  - armhf
-  - i386
 startup: services
 boot: auto
 services:
